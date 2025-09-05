@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hey there, I'm Vatsal Shrivastava 
 
-<!--
-**VATSAL200600/VATSAL200600** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 **Cybersecurity Explorer | B.Tech CSE (Cyber Security) @ VIT**  
+💻 Bug Bounty Hunter | CTF Player | Programmer (Python, Java, C/C++)  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚩 Achievements  
+- 🥈 **CyberSecure-X CTF 2025** – Ranked **26th out of 90 teams**  
+- 💻 **EHAX CTF 2025** – Ranked **250th out of 730 teams**  
+- 🌍 Active on **HackTheBox, TryHackMe, HackerOne**
+
+---
+
+## 🛠️ Tech Stack  
+- **Languages:** Python, Java, C, C++  
+- **Cybersecurity:** Web Exploitation, Reverse Engineering, Cryptography, Forensics  
+- **Tools:** Linux, Bash, Git, Wireshark, Burp Suite  
+- **Platforms:** HackTheBox, TryHackMe, CTFtime  
+
+---
+
+
+## 🌐 Connect with Me  
+- 💼 [LinkedIn](https://linkedin.com/in/vatsal-shrivastava-08545031b)  
+- ✉️ Email: vatsalshrivastava2006@gmail.com
+
+---
+✨ *“Hack to Learn, Learn to Secure.”*  
